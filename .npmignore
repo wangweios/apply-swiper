@@ -1,0 +1,10 @@
+src
+example
+node_modules
+vite.config.js
+index.html
+.gitignore
+.vscode
+.idea
+*.log
+

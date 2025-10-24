@@ -1,0 +1,38 @@
+{
+  "name": "applyswiper",
+  "version": "1.0.0",
+  "description": "与苹果动画一样丝滑的Vue滑动组件",
+  "main": "dist/applyswiper.umd.js",
+  "module": "dist/applyswiper.es.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "uniapp",
+    "vue3",
+    "swiper",
+    "苹果",
+    "动画",
+    "丝滑",
+    "slider",
+    "carousel",
+    "移动端"
+  ],
+  "author": "wangwei",
+  "license": "ISC",
+  "peerDependencies": {
+    "vue": "^3.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "sass-embedded": "^1.93.2",
+    "vite": "^5.0.0",
+    "vue": "^3.4.0"
+  }
+}
